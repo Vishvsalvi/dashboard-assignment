@@ -17,7 +17,6 @@ function App() {
           <Route path="/assets" element={<Assets />} />
           <Route path="/uploads" element={<Uploads />} />
           <Route path="/payments" element={<Payments />} />
-          <Route path="/profile" element={<Profile />} />
         </Routes>
       </main>
     </Router>
