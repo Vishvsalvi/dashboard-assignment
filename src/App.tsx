@@ -11,7 +11,6 @@ function App() {
   return (
     <Router>
       <main className="bg-gray-50 w-full min-h-screen pt-14 md:pt-0 pb-16 md:pb-0">
-        <Navbar />
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/posts" element={<Posts />} />
